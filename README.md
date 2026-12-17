@@ -34,10 +34,5 @@
 
 ---
 
-### 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=MartinoKelvin&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4)
-
----
-
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
